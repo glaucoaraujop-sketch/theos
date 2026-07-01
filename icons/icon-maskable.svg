@@ -1,0 +1,32 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2A2F5C"/>
+      <stop offset="55%" stop-color="#1B1E3B"/>
+      <stop offset="100%" stop-color="#101230"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6D592"/>
+      <stop offset="55%" stop-color="#E6B863"/>
+      <stop offset="100%" stop-color="#C9963F"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#F2C879" stop-opacity="0.38"/>
+      <stop offset="70%" stop-color="#F2C879" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#F2C879" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Fundo full-bleed: o SO recorta em círculo/squircle -->
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="256" cy="236" r="150" fill="url(#glow)"/>
+
+  <!-- Theta menor, dentro da zona segura (~80%) -->
+  <g>
+    <ellipse cx="256" cy="252" rx="84" ry="106" fill="none" stroke="url(#gold)" stroke-width="20"/>
+    <rect x="202" y="241" width="108" height="22" rx="11" fill="url(#gold)"/>
+  </g>
+
+  <!-- Página sugerida, mantida dentro da zona segura -->
+  <path d="M 188 372 Q 256 356 324 372" stroke="#F2C879" stroke-width="6" stroke-opacity="0.55" fill="none" stroke-linecap="round"/>
+</svg>

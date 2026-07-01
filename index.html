@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#1B1E3B" />
+  <meta name="description" content="Digite um assunto e receba o melhor texto bíblico, com contexto e aplicação — base: Tradução do Novo Mundo." />
+  <title>Theos — Pesquisador de Textos Bíblicos</title>
+
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Theos" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <img src="icons/icon-192.png" alt="Theos" class="logo" width="34" height="34" />
+    <h1>Theos</h1>
+    <span class="tagline">Pesquisador de Textos Bíblicos</span>
+  </header>
+
+  <main>
+    <form id="form" class="search" autocomplete="off">
+      <label for="assunto" class="sr-only">Assunto</label>
+      <input
+        id="assunto"
+        name="assunto"
+        type="text"
+        placeholder="Digite um assunto: ansiedade, perdão, decisão…"
+        enterkeyhint="search"
+        required
+      />
+      <button id="btn" type="submit" aria-label="Pesquisar">Pesquisar</button>
+    </form>
+
+    <p class="hint" id="hint">
+      Ex.: <button class="chip" type="button">ansiedade</button>
+      <button class="chip" type="button">perdão</button>
+      <button class="chip" type="button">tomar uma decisão</button>
+      <button class="chip" type="button">gratidão</button>
+    </p>
+
+    <section id="status" class="status" hidden></section>
+    <section id="resultado" class="resultado" aria-live="polite"></section>
+  </main>
+
+  <footer class="rodape">
+    <small>Versículos: <strong>Tradução do Novo Mundo</strong> · Explicações no estilo de jw.org · Theos</small>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

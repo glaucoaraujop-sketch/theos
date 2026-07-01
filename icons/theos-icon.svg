@@ -1,0 +1,31 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1B1E3B"/>
+      <stop offset="100%" stop-color="#0D0F23"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2C879"/>
+      <stop offset="100%" stop-color="#C9963F"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#F2C879" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#F2C879" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- App icon background (rounded square, iOS-style) -->
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+
+  <!-- Soft glow behind the symbol -->
+  <circle cx="256" cy="200" r="170" fill="url(#glow)"/>
+
+  <!-- Greek letter Theta (Θ) as the central symbol -->
+  <g>
+    <ellipse cx="256" cy="256" rx="108" ry="140" fill="none" stroke="url(#gold)" stroke-width="22"/>
+    <line x1="148" y1="256" x2="364" y2="256" stroke="url(#gold)" stroke-width="22" stroke-linecap="round"/>
+  </g>
+
+  <!-- Fine line suggesting an open page beneath the theta -->
+  <path d="M 150 400 Q 256 380 362 400" stroke="#F2C879" stroke-width="6" stroke-opacity="0.55" fill="none" stroke-linecap="round"/>
+</svg>
